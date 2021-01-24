@@ -14,7 +14,7 @@
 
 # Profiling
 A segment tree over range of 1 to 10,000 will have:
--   10,000 leaf nodes and 9,999 non-leaf nodes.
+-   `10,000` leaf nodes and `9,999` non-leaf nodes.
 -   Each node size is `64 Bytes` in current implementation.
 -   Total memory taken by segment tree `64 * 19,999 = 1,279,936 Bytes` or `1.22 MB`
 
