@@ -18,6 +18,10 @@ A segment tree over range of 1 to 10,000 will have:
 -   Each node size is `64 Bytes` in current implementation.
 -   Total memory taken by segment tree will be `64 * 19,999 = 1,279,936 Bytes` or `1.22 MB`
 
-# Higher dimensions
-
-# Preserving history - Persistence
+# Todo(s)
+-   Memory efficient implementation
+-   Update operation
+-   concurrent get/update/build operations
+-   Range updates via Lazy propogation
+-   Higher dimension
+-   Preserving history - Persistence
