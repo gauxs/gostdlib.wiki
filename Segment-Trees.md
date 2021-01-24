@@ -12,6 +12,12 @@
 -   User defined `Range` enabling user to define their own range types like integer, date etc.
 -   User defined `SegmentData` enabling users to build the segment tree over any kind of data.
 
+# Profiling
+A segment tree over range of 1 to 10,000 will have:
+-   10,000 leaf nodes and 9,999 non-leaf nodes.
+-   Each node size is `64 Bytes` in current implementation.
+-   Total memory taken by segment tree `64 * 19,999 = 1,279,936 Bytes` or `1.22 MB`
+
 # Higher dimensions
 
 # Preserving history - Persistence
