@@ -1,7 +1,7 @@
+# Overview
+![A basic segment tree](https://iq.opengenus.org/content/images/2019/01/1-2.png)
+
 # Properties of segment trees
-![Segment Tree](https://he-s3.s3.amazonaws.com/media/uploads/a0c7f90.jpg)
-<br>
-<br>
 `n - number of vertices`
 
 -   Height: `O(logn)`
