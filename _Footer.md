@@ -1,2 +1,1 @@
-<pre><code>                                                          🄶🄰🅄🅇 </code></pre>
-<pre><code>                                                          Ꮆ闩ㄩ〤 </code></pre>
+<pre><code>                                                               </code>Ꮆ闩ㄩ〤</pre>
