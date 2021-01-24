@@ -15,3 +15,6 @@
 # Higher dimensions
 
 # Preserving history - Persistence
+
+# Possible queries
+1.   `Finding the k-th smallest number in a range`
