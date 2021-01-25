@@ -1,5 +1,5 @@
 # Overview
-![A basic segment tree](https://iq.opengenus.org/content/images/2019/01/1-2.png)
+![A basic segment tree](https://miro.medium.com/max/632/1*cQMJz0g083iVgP8Df4XfVQ.jpeg)
 
 # Properties of segment trees
 `n - number of vertices`
